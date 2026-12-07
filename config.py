@@ -41,7 +41,7 @@ WORKER_MODEL_ID = "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
 # CLOUDFORMATION EXPORTS LOADER (lazy, cached)
 # ─────────────────────────────────────────────
 _exports_cache = None
-
+                     
 
 class ConfigError(RuntimeError):
     """Raised when a required AWS resource identifier cannot be resolved."""
